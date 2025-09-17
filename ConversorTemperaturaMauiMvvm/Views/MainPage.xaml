@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConversorTemperaturaMauiMvvm.MainPage"
+             Title="Conversor Temperatura">
+                
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="14">
+            <Label Text="Conversor de Temperaturas" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center"/>
+            
+               <HorizontalStackLayout>
+
+                <Label Text="Celsius: " VerticalTextAlignment="Center" Padding="16"/>
+
+                <Entry Placeholder="Ex:25.5" Keyboard="Numeric" Text="{Binding AmountText}" WidthRequest="120" HorizontalOptions="Start"/>
+                
+               </HorizontalStackLayout>
+            
+
+            <Grid>
+
+                <Button Text="Converter" Command="{Binding ConvertCommand}" HorizontalOptions="Center" BackgroundColor="Grey" TextColor="Black"/>
+
+            </Grid>
+
+
+
+
+            <Grid>
+
+                <Frame Padding="16" HasShadow="False" WidthRequest="1260" HorizontalOptions="Start" BackgroundColor="Transparent" >
+
+                    <Label Text="{Binding ResultText}" FontSize="18" FontAttributes="Bold"  WidthRequest="500" HorizontalOptions="Center" />
+
+                </Frame>
+
+
+
+                <Button Text="Limpar" Command="{Binding ClearComaand}" WidthRequest="100" HorizontalOptions="End"/>
+
+
+            </Grid>
+            
+            <Grid>
+
+                <Label Text="Dica: use vírgula ou ponto para decimais (ex:21,3 ou 21.3)" HorizontalOptions="Center" TextColor="Grey"/>
+            </Grid>
+            
+
+        </VerticalStackLayout>
+           
+    </ScrollView>
+
+</ContentPage>

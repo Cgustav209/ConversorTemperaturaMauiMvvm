@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConversorTemperaturaMauiMvvm", "ConversorTemperaturaMauiMvvm\ConversorTemperaturaMauiMvvm.csproj", "{678E8F08-D44E-484E-B82F-AB545B81451F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{678E8F08-D44E-484E-B82F-AB545B81451F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{678E8F08-D44E-484E-B82F-AB545B81451F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{678E8F08-D44E-484E-B82F-AB545B81451F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{678E8F08-D44E-484E-B82F-AB545B81451F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E4044FC0-660C-4210-A640-274C695F15CA}
+	EndGlobalSection
+EndGlobal
